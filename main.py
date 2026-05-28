@@ -25,8 +25,8 @@ BULLET_SPEED = 8
 
 ENEMY_WIDTH = 40
 ENEMY_HEIGHT = 28
-ENEMY_BASE_SPEED = 1.5
-ENEMY_DROP = 20
+ENEMY_BASE_SPEED = 0.7
+ENEMY_DROP = 12
 ENEMY_COLS = 8
 ENEMY_ROWS = 4
 
@@ -195,7 +195,7 @@ class EnemyGroup:
     def __init__(self, wave=1):
         self.enemies = []
         self.direction = 1
-        self.speed = ENEMY_BASE_SPEED + (wave - 1) * 0.3
+        self.speed = ENEMY_BASE_SPEED + (wave - 1) * 0.1
         self.shoot_chance = 0.002 + (wave - 1) * 0.0005
         self.create_grid()
 
